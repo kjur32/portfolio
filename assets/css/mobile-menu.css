@@ -1,0 +1,199 @@
+/* Mobile menu styles (replace/merge into your existing mobile CSS)
+   - opaque overlay to avoid "ghosting"
+   - hamburger sits top-right in header (assumes header uses space-between)
+   - links are large/plain (no boxes)
+   - hamburger hidden while menu is open
+   - close (X) elevated above menu content
+   - scroll-to-top hidden while menu is open via .menu-open on documentElement
+*/
+
+/* Hamburger (mobile opener) — placed in header, top-right */
+.hamburger {
+  display: flex;
+  background: none;
+  border: none;
+  width: 40px;
+  height: 28px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0;
+  cursor: pointer;
+  z-index: 1300; /* sits above page content */
+}
+.hamburger span {
+  height: 2px;
+  width: 100%;
+  background: #fff;
+  border-radius: 2px;
+  display: block;
+}
+
+/* Hide mobile UI on larger screens (>= 769px) */
+@media (min-width: 769px) {
+  .mobile-only { display: none !important; }
+}
+
+/* Overlay: near-opaque so the underlying page does not show through multiple times */
+#mobileMenu {
+  position: fixed;
+  inset: 0;
+  background: rgba(8,10,14,0.96); /* nearly opaque */
+  backdrop-filter: blur(4px);
+  transform: translateX(-100%);
+  transition: transform 360ms cubic-bezier(.2,.9,.2,1), opacity 220ms ease;
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  padding: env(safe-area-inset-top, 20px) 18px 24px;
+  pointer-events: none;
+  opacity: 0;
+}
+
+/* Inner wrapper holds the menu content centered and padded */
+#mobileMenu .menu-inner {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 18px 12px;
+  background: transparent; /* IMPORTANT: keep transparent to avoid layered backgrounds */
+}
+
+/* Open state */
+#mobileMenu.open {
+  transform: translateX(0);
+  pointer-events: auto;
+  opacity: 1;
+}
+
+/* Top row: logo left, close button right */
+.menu-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 6px;
+}
+.menu-top .logo {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-size: 1.05rem;
+  color: #fff;
+}
+
+/* Close (X) — elevated so it's always clearly visible */
+#closeMenu {
+  position: relative;
+  z-index: 1250; /* higher than most menu content */
+  background: rgba(255,255,255,0.03);
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  cursor: pointer;
+}
+#closeMenu svg { stroke: #fff; }
+#closeMenu:focus { outline: 2px solid rgba(255,255,255,0.12); outline-offset: 4px; }
+
+/* Links: large, clean, no boxed backgrounds */
+.menu-links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  justify-content: center;
+  align-items: center;
+  padding: 6vh 12px;
+  flex: 1; /* let links center vertically */
+}
+.menu-links a {
+  font-size: 2.2rem;      /* large and readable */
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 0;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+  background: transparent; /* no boxes */
+  box-shadow: none;
+  transition: color 160ms ease, transform 160ms ease;
+}
+.menu-links a:hover,
+.menu-links a:focus {
+  color: #cdefff;
+  transform: translateX(6px);
+}
+
+/* Subtle stagger enter animation (keeps links clean while animating) */
+#mobileMenu.open .menu-links a {
+  opacity: 0;
+  transform: translateX(-8px);
+  transition: transform 300ms cubic-bezier(.2,.9,.2,1), opacity 300ms ease;
+}
+#mobileMenu.open .menu-links a:nth-child(1) { transition-delay: 0.06s; opacity: 1; transform: none; }
+#mobileMenu.open .menu-links a:nth-child(2) { transition-delay: 0.12s; opacity: 1; transform: none; }
+#mobileMenu.open .menu-links a:nth-child(3) { transition-delay: 0.18s; opacity: 1; transform: none; }
+#mobileMenu.open .menu-links a:nth-child(4) { transition-delay: 0.24s; opacity: 1; transform: none; }
+
+/* Footer: copyright left, socials right */
+.menu-bottom {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 6px;
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.9);
+}
+.menu-bottom .socials {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.menu-bottom .socials a {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.03);
+  transition: background 160ms ease, transform 160ms ease;
+}
+.menu-bottom .socials a img {
+  width: 18px;
+  height: 18px;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+.menu-bottom .socials a:hover { transform: translateY(-3px); background: rgba(255,255,255,0.06); }
+
+/* HIDE hamburger while menu is open (prevents overlap over the close X) */
+.menu-open .hamburger,
+#mobileMenu.open ~ .hamburger,
+#mobileMenu.open .hamburger {
+  display: none !important;
+}
+
+/* HIDE scroll-to-top while menu is open (multiple selectors for robustness) */
+.menu-open #scrollToTop,
+#mobileMenu.open ~ #scrollToTop,
+#mobileMenu.open #scrollToTop {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  #mobileMenu { transition: none; }
+  .menu-links a { transition: none; transform: none; opacity: 1 !important; }
+}

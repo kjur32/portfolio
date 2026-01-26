@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Your Name</title>
+<link rel="stylesheet" href="assets/css/hero.all.css">
+
+<link rel="stylesheet" href="assets/css/reset.css">
+<link rel="stylesheet" href="assets/css/desktop-nav.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+<link rel="stylesheet" href="assets/css/mobile-menu.css">
+<link rel="stylesheet" href="assets/css/scroll.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<main id="scroll">
+<!-- ================= HEADER ================= -->
+<header>
+    <div class="nav-left desktop-only">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="logo center-logo">
+        <img src="assets/images/kevinjurado_logo.png" alt="Kevin Jurado Logo" loading="lazy">
+    </div>
+
+    <div class="nav-right desktop-only socials">
+        <a href="https://ph.linkedin.com/in/kevinjurado" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="#0077b5">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+            </svg>
+        </a>
+        <a href="https://github.com/kjur32/portfolio" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="#333">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+            </svg>
+        </a>
+        <a href="#contact">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="#e74c3c">
+                <path d="M12 12.713l-11.985-9.713h23.971l-11.986 9.713zm-5.425-1.822l-6.575-5.329v12.501l6.575-7.172zm10.85 0l6.575 7.172v-12.501l-6.575 5.329zm-1.557 1.261l-3.868 3.135-3.868-3.135-8.11 8.848h23.956l-8.11-8.848z"/>
+            </svg>
+        </a>
+    </div>
+
+    <button id="openMenu" class="hamburger mobile-only" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+    </button>
+
+    <!-- Mobile menu overlay -->
+    <nav id="mobileMenu" class="mobile-only" aria-hidden="true" role="navigation">
+    <div class="menu-inner">
+        <div class="menu-top">
+        <span class="logo"><img src="assets/images/kevinjurado_logo.png" alt="Kevin Jurado Logo" loading="lazy"></span>
+        <button id="closeMenu" aria-label="Close menu">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="18" height="18">
+            <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+        </button>
+        </div>
+
+        <div class="menu-links" role="menu">
+        <a href="#home" role="menuitem">Home</a>
+        <a href="#skills" role="menuitem">Skills</a>
+        <a href="#projects" role="menuitem">Projects</a>
+        <a href="#contact" role="menuitem">Contact</a>
+        </div>
+
+        <div class="menu-bottom">
+        <span class="copyright">© 2026 Kevin Jurado</span>
+        <div class="socials">
+            <a href="https://ph.linkedin.com/in/" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="#0077b5">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+            </a>
+            <a href="https://github.com/" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="#333">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+            </a>
+            <a href="#contact">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="#e74c3c">
+                    <path d="M12 12.713l-11.985-9.713h23.971l-11.986 9.713zm-5.425-1.822l-6.575-5.329v12.501l6.575-7.172zm10.85 0l6.575 7.172v-12.501l-6.575 5.329zm-1.557 1.261l-3.868 3.135-3.868-3.135-8.11 8.848h23.956l-8.11-8.848z"/>
+                </svg>
+            </a>
+        </div>
+        </div>
+    </div>
+    </nav>
+
+</header>
+
+<!-- ================= INTRO ================= -->
+<section id="panel home" class="panel hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="kicker reveal" data-delay="60">Hi, I’m</div>
+      <h1 class="hero-title reveal" data-delay="120">Kevin Jurado — Fullstack Developer</h1>
+      <p class="hero-sub reveal" data-delay="260">I build beautiful, fast, and accessible interfaces. I specialize in modern design systems—crafting experiences that feel delightful and perform exceptionally well.</p>
+
+      <div class="hero-ctas reveal" data-delay="420">
+        <a href="#projects" class="btn btn-primary">See Projects</a>
+        <a href="#contact" class="btn btn-ghost">Contact</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="float-grid" aria-hidden="true">
+        <div class="float-item"></div>
+        <div class="float-item"></div>
+        <div class="float-item"></div>
+        <div class="float-item"></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-down">↓</div>
+</section>
+
+<!-- ========== HOME ========== -->
+<section class="panel home" id="home" aria-labelledby="home-heading">
+  <div class="home-bg" aria-hidden="true"></div>
+
+  <div class="home-inner">
+    <!-- Avatar / Visual -->
+    <div class="home-visual" aria-hidden="false">
+      <div class="avatar">
+        <img src="assets/images/watercolor_kevin.jpg" alt="Your Name — portrait">
+      </div>
+    </div>
+
+    <!-- Simple intro text -->
+    <div class="home-content" role="region" aria-label="About me">
+      <p class="role">Frontend Developer & Visual Designer</p>
+      <h1 id="home-heading">Kevin Jurado</h1>
+      <p class="desc">
+        I design and develop responsive, accessible, and performance-optimized web experiences with smooth animations, focusing on clarity, usability, and strong Core Web Vitals scores.
+      </p>
+
+      <div class="home-actions">
+        <a class="btn primary" href="#contact">Contact</a>
+        <a class="btn ghost" href="assets/resume2026.docx" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-down" aria-hidden="true">↓</div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="panel" id="skills" aria-labelledby="skills-heading">
+  <div class="container">
+    <h2 id="skills-heading" class="section-title">Skills</h2>
+
+    <div class="skills-container" role="list">
+
+      <article class="skill-box" role="listitem" tabindex="0">
+        <div class="skill-image" aria-hidden="true">
+          <img src="assets/images/undraw_stepping-up_i0i7.svg" alt="" loading="lazy">
+        </div>
+        <div class="skill-content">
+          <h3 class="skill-title">Frontend</h3>
+          <p class="skill-desc">UI development, component design and responsive layouts.</p>
+          <ul class="skill-tags" aria-hidden="true">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+            <li>PHP</li>
+            <li>Python</li>
+            <li>Shopify</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="skill-box" role="listitem" tabindex="0">
+        <div class="skill-image" aria-hidden="true">
+          <img src="assets/images/undraw_add-post_prex.svg" alt="" loading="lazy">
+        </div>
+        <div class="skill-content">
+          <h3 class="skill-title">Design & Prototyping</h3>
+          <p class="skill-desc">Visual design systems, UI patterns and rapid prototyping.</p>
+          <ul class="skill-tags" aria-hidden="true">
+            <li>Figma</li>
+            <li>Responsive Design</li>
+            <li>Wireframing</li>
+            <li>UI/UX</li>
+            <li>Dribbble</li>
+            <li>Behance</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="skill-box" role="listitem" tabindex="0">
+        <div class="skill-image" aria-hidden="true">
+          <img src="assets/images/undraw_ai-research-assistant_cxx0.svg" alt="" loading="lazy">
+        </div>
+        <div class="skill-content">
+          <h3 class="skill-title">Interactions</h3>
+          <p class="skill-desc">Motion, micro-interactions and performant animations.</p>
+          <ul class="skill-tags" aria-hidden="true">
+            <li>CSS Transitions</li>
+            <li>CSS Animations</li>
+            <li>Hover Effects</li>
+            <li>Scroll Animations</li>
+            <li>Micro-interactions</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="skill-box" role="listitem" tabindex="0">
+        <div class="skill-image" aria-hidden="true">
+          <img src="assets/images/undraw_handshake-deal_nwk6.svg" alt="" loading="lazy">
+        </div>
+        <div class="skill-content">
+          <h3 class="skill-title">Collaboration</h3>
+          <p class="skill-desc">Working in teams, version control and client communication.</p>
+          <ul class="skill-tags" aria-hidden="true">
+            <li>Git</li>
+            <li>Agile</li>
+            <li>Code Reviews</li>
+            <li>Client Workflows</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <div class="scroll-down" aria-hidden="true">↓</div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="panel projects" id="projects" aria-labelledby="projects-heading">
+  <div class="container">
+    <div class="center-text">
+      <h2 id="projects-heading">Projects</h2>
+      <p class="lead">A curated selection of my most recent work. Tap or click a card to open the live demo or source code.</p>
+    </div>
+
+    <div class="projects-grid" role="list">
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Project: Mp1st">
+        <div class="project-media">
+          <img src="assets/images/projects/mp1st.webp" alt="Screenshot of Aurora Dashboard" loading="lazy" width="1200" height="675">
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Multiplayer First (Mp1st)</h3>
+          <p class="project-excerpt">Built and optimized responsive layouts for a gaming news website, focusing on performance, usability, and mobile-friendly design.</p>
+          <ul class="project-tags" aria-hidden="true">
+            <li>Wordpress</li>
+            <li>PHP</li>
+            <li>CSS | JS</li>
+          </ul>
+          <div class="project-links">
+            <a class="btn small" href="https://mp1st.com" target="_blank" rel="noopener">Live</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Project: Great Deals International">
+        <div class="project-media">
+          <img src="assets/images/projects/greatdeals.webp" alt="Screenshot of Pixel Portfolio" loading="lazy" width="1200" height="675">
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Great Deals International</h3>
+          <p class="project-excerpt">Developed and customized Shopify e-commerce stores with optimized layouts, product management, and secure checkout systems.</p>
+          <ul class="project-tags" aria-hidden="true">
+            <li>Shopify</li>
+            <li>Square Space</li>
+            <li>Liquid</li>
+          </ul>
+          <div class="project-links">
+            <a class="btn small" href="https://greatdealsinternational.com" target="_blank" rel="noopener">Live</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Project: Pacific Trading Supplies">
+        <div class="project-media">
+          <img src="assets/images/projects/pacifictradingsupplies.webp" alt="Screenshot of Commerce Lite" loading="lazy" width="1200" height="675">
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Pacific Trading Supplies LLC</h3>
+          <p class="project-excerpt">Developed and customized Shopify e-commerce stores with optimized layouts, product management, and secure checkout systems.</p>
+          <ul class="project-tags" aria-hidden="true">
+            <li>Shopify</li>
+            <li>GoDaddy</li>
+            <li>Liquid</li>
+          </ul>
+          <div class="project-links">
+            <a class="btn small" href="https://pacifictradingsupplies.com/" target="_blank" rel="noopener">Live</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" tabindex="0" aria-label="Project: Islaminc">
+        <div class="project-media">
+          <img src="assets/images/projects/islaminc.webp" alt="Screenshot of Motion Library" loading="lazy" width="1200" height="675">
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Islaminc</h3>
+          <p class="project-excerpt">Built a responsive business website with modern UI, optimized performance, and cross-browser support.</p>
+          <ul class="project-tags" aria-hidden="true">
+            <li>Wordpress</li>
+            <li>GoDaddy</li>
+            <li>PHP</li>
+            <li>CSS | JS</li>
+          </ul>
+          <div class="project-links">
+            <a class="btn small" href="https://islaminc.net" target="_blank" rel="noopener">Live</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+
+  <div class="scroll-down" aria-hidden="true">↓</div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="panel contact-simple" id="contact" aria-labelledby="contact-heading">
+  <div class="contact-inner">
+
+    <!-- Visual / intro -->
+    <div class="contact-hero" role="region" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Let’s work together</h2>
+      <p class="intro">
+        I build clean, animated, and accessible web experiences. Available for freelance, collaborations,
+        and full-time roles — let’s chat about your next project.
+      </p>
+
+      <div class="contact-cta">
+        <a class="btn primary" href="mailto:kjur32@gmail.com">Email</a>
+        <a class="btn ghost" href="tel:+63-915-975-0659">Call</a>
+      </div>
+
+      <ul class="contact-list" aria-label="Contact details">
+        <li><strong>Email</strong><a href="mailto:kjur32@gmail.com"> kjur32@gmail.com</a></li>
+        <li><strong>Phone</strong><a href="tel:+639123456789"> +63 915 975 0659</a></li>
+        <li><strong>Location</strong><span> Philippines</span></li>
+      </ul>
+
+      <ul class="socials" aria-label="Social links">
+        <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">X</a></li>
+      </ul>
+    </div>
+
+    <!-- Image / decorative visual -->
+    <figure class="contact-visual" role="img" aria-label="contact">
+      <img src="assets/images/pexels-tphotography-215367.webp" alt="contact" loading="lazy">
+      <figcaption class="visually-hidden">Portrait of Your Name</figcaption>
+    </figure>
+
+  </div>
+
+</section>
+
+
+</main>
+
+<button id="scrollToTop" aria-label="Scroll to top" title="Scroll to top">↑</button>
+<script defer src="assets/hero.all.js"></script>
+<script defer src="assets/js/script.js"></script>
+<script defer src="assets/js/mobile/mobile-menu.js"></script>
+<script defer src="assets/js/ui/desktop-nav.js"></script>
+<script defer src="assets/js/ui/scroll-down.js"></script>
+<script defer src="assets/js/ui/scroll-to-top.js"></script>
+
+</body>
+
+<footer class="site-footer" role="contentinfo" aria-label="Site footer">
+  <div class="footer-inner">
+    <div class="footer-brand" aria-hidden="true">
+      <strong>Kevin Jurado</strong>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="footer-socials" aria-label="Social links">
+      <a href="https://ph.linkedin.com/in/kevinjurado" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/kjur32/portfolio" target="_blank" rel="noopener">GitHub</a>
+      <a href="#contact" target="_blank" rel="noopener">Email</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      &copy; <span id="currentYear" aria-hidden="true"></span> Kevin Jurado. All rights reserved.
+    </p>
+  </div>
+
+  <!-- set the year automatically; place this script near the end of the page (before </body>) -->
+  <script src="/assets/js/footer-year.js" defer></script>
+</footer>
+
+</html>
